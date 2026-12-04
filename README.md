@@ -36,3 +36,9 @@ To install it, copy `build/Slotbar.app` into `/Applications` before you turn on 
 ## Privacy
 
 Slotbar reads window titles and app names only to display them. It stores nothing except its own on/off settings, and it makes no network connections.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+Slotbar is an independent project and is not affiliated with or endorsed by Microsoft or Apple. "Windows" is a trademark of Microsoft Corporation, and "macOS" is a trademark of Apple Inc.
